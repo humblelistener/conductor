@@ -16,6 +16,9 @@ services:
     volumes:
       - .:/workspace/conductor:cached
 
+  # ai-stack is a cross-repo dependency; run it separately or point AI_ENDPOINT to an existing instance.
+
+
   postgres:
     image: postgres:16
     environment:
