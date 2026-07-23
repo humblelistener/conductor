@@ -10,13 +10,13 @@ services:
     environment:
       PORT: "3000"
       DB_ENDPOINT: "postgres://conductor:conductor@postgres:5432/conductor?sslmode=disable"
-      AI_ENDPOINT: "http://ai-stack:8080"
+      AI_ENDPOINT: "http://mock-ai-stack:8080"
     depends_on:
       - postgres
     volumes:
       - .:/workspace/conductor:cached
 
-  # ai-stack is a cross-repo dependency; run it separately or point AI_ENDPOINT to an existing instance.
+  # mock-ai-stack is a cross-repo dependency; run it separately or point AI_ENDPOINT to an existing instance.
 
 
   postgres:

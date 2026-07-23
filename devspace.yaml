@@ -1,4 +1,4 @@
-name: conductor
+name: mock-conductor
 version: v1
 
 image:
@@ -6,9 +6,9 @@ image:
   context: .
 
 dependencies:
-  - name: ai-stack
+  - name: mock-ai-stack
     source:
-      git: https://github.com/humblelistener/ai-stack.git
+      git: https://github.com/humblelistener/mock-ai-stack.git
       branch: main
     profile: default
     vars:
@@ -27,5 +27,5 @@ dev:
     - name: DB_ENDPOINT
       value: postgres://conductor:conductor@postgres:5432/conductor?sslmode=disable
     - name: AI_ENDPOINT
-      value: http://ai-stack:8080
+      value: http://mock-ai-stack:8080
   command: ["go", "run", "."]
