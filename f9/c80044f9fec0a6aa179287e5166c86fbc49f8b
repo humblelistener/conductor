@@ -1,0 +1,25 @@
+docker-compose.yml
+  s_d7346a959c2f1c::t_0df561b1a20fdb 1-32
+devspace.yaml
+  s_d7346a959c2f1c::t_259dd13ea97030 31
+.devcontainer/devcontainer.json
+  s_d7346a959c2f1c::t_6bce597622f020 3-6
+initdb/001_init.sql
+  s_d7346a959c2f1c::t_f0b3468d071037 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "f9c80044f9fec0a6aa179287e5166c86fbc49f8b",
+  "prompts": {},
+  "sessions": {
+    "s_d7346a959c2f1c": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "dazzling-sweater",
+        "model": "unknown"
+      },
+      "human_author": "Karthik Padmanabhan <karthik@Karthiks-MacBook-Pro.local>"
+    }
+  }
+}
