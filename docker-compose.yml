@@ -1,7 +1,7 @@
 version: "3.8"
 
 services:
-  conductor:
+  mock-conductor:
     build:
       context: .
       dockerfile: Dockerfile
@@ -14,7 +14,7 @@ services:
     depends_on:
       - postgres
     volumes:
-      - .:/workspace/conductor:cached
+      - .:/workspace/mock-conductor:cached
 
   # mock-ai-stack is a cross-repo dependency; run it separately or point AI_ENDPOINT to an existing instance.
 
