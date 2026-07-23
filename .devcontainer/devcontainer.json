@@ -1,9 +1,9 @@
 {
   "name": "conductor",
-  "image": "mcr.microsoft.com/devcontainers/go:1.23",
-  "features": {},
-  "postCreateCommand": "go mod download",
-  "forwardPorts": [3000],
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "conductor",
+  "workspaceFolder": "/workspace/conductor",
+  "shutdownAction": "stopCompose",
   "customizations": {
     "vscode": {
       "extensions": [

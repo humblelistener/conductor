@@ -6,19 +6,6 @@ image:
   context: .
 
 dependencies:
-  - name: postgres
-    source:
-      git: https://github.com/humblelistener/postgres.git
-      branch: main
-    profile: default
-    vars:
-      - name: POSTGRES_USER
-        value: conductor
-      - name: POSTGRES_PASSWORD
-        value: conductor
-      - name: POSTGRES_DB
-        value: conductor
-
   - name: ai-stack
     source:
       git: https://github.com/humblelistener/ai-stack.git
@@ -41,4 +28,4 @@ dev:
       value: postgres://conductor:conductor@postgres:5432/conductor?sslmode=disable
     - name: AI_ENDPOINT
       value: http://ai-stack:8080
-  command: ["./conductor"]
+  command: ["go", "run", "."]
