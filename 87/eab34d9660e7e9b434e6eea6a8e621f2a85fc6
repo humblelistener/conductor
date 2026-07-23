@@ -1,0 +1,21 @@
+go.mod
+  s_d7346a959c2f1c::t_e08be7b3db42b9 1-5
+go.sum
+  s_d7346a959c2f1c::t_d1d50ae1857d88 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "87eab34d9660e7e9b434e6eea6a8e621f2a85fc6",
+  "prompts": {},
+  "sessions": {
+    "s_d7346a959c2f1c": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "dazzling-sweater",
+        "model": "unknown"
+      },
+      "human_author": "Karthik Padmanabhan <karthik@Karthiks-MacBook-Pro.local>"
+    }
+  }
+}
