@@ -1,0 +1,14 @@
+{
+  "name": "conductor",
+  "image": "mcr.microsoft.com/devcontainers/go:1.23",
+  "features": {},
+  "postCreateCommand": "go mod download",
+  "forwardPorts": [3000],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "golang.go"
+      ]
+    }
+  }
+}
