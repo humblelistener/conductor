@@ -1,0 +1,19 @@
+docker-compose.yml
+  s_d7346a959c2f1c::t_bb8b6a189ea519 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "a5bc00212f549b8ce412846bf9eda53af7bd8545",
+  "prompts": {},
+  "sessions": {
+    "s_d7346a959c2f1c": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "dazzling-sweater",
+        "model": "unknown"
+      },
+      "human_author": "Karthik Padmanabhan <karthik@Karthiks-MacBook-Pro.local>"
+    }
+  }
+}
